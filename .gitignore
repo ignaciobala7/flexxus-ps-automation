@@ -1,0 +1,15 @@
+.env
+.env.local
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.streamlit/
+ml_tokens.json
+*.csv
+*.log
+.DS_Store
+venv/
+env/
+dataset/
+.claude/
